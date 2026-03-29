@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "gaming-og-unge",
+  // Set this to today's date
+  "compatibility_date": "2026-03-27",
+  "assets": {
+    "not_found_handling": "single-page-application"
+  },
+  "main": "./worker/index.ts"
+}

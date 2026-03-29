@@ -1,120 +1,68 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
+import { Link } from 'react-router-dom'
+import esportsHero from './assets/esports-hero.jpg'
+import dgiLogo from './assets/dgi-logo.png'
+import gamingController from './assets/gaming-controller.jpg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
+    <div className="page">
+      {/* Hero Section */}
+      <section className="hero">
+        <img className="hero-bg" src={esportsHero} alt="Esports players" />
+        <div className="hero-overlay" />
+        <div className="hero-content">
+          <img className="dgi-logo" src={dgiLogo} alt="DGI logo" />
+          <h1 className="hero-title">gaming og unge</h1>
+          <p className="hero-text">
+            Gaming har bragt stor bekymring hos forældre, om at deres børn bliver
+            afhængige af gaming. Men det har faktisk også har en positiv effekt og
+            styrke fælleskabet, mellem unge og børn.
           </p>
         </div>
-        <button
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
       </section>
 
-      <div className="ticks"></div>
+      {/* Addiction Section */}
+      <section className="content-section">
+        <h2 className="section-title">spil og afhængelighed</h2>
+        <p className="section-text">
+          Siden gaming er blevet populært blandt unge, har deres forældre, måske
+          heriblandt jer hvis i har børn, været bekymrende at jeres børn ikke laver
+          andet end at spille og ender med at bliver afhængelige. Det er et reelt
+          problem i følge forskning, og mage kilder.
+        </p>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
+        <blockquote className="quote">
+          <p>
+            "Når man lider af spilafhængighed betyder det, at man prioriterer
+            computerspil eller spil i virkeligheden så højt, at det har skadelige
+            konsekvenser."
+          </p>
+        </blockquote>
+
+        <p className="section-text">
+          Men der er også gode ting ved gaming, det kan øge barnets evne til at
+          tænke og give bedre reflekser. Gaming kan også styrke fælleskab og
+          samarbejde mellem unge. Derfor er vores mål, at informere jer om det gode
+          ved gaming, og at forbedre jeres forståelse for jeres børn, og spil. og
+          hvordan man sørger for, at børn oug unge ikke bliver for afhængige af
+          gaming.
+        </p>
       </section>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+      {/* Navigation Boxes */}
+      <section className="nav-boxes">
+        <Link to="/det-gode" className="nav-box nav-box--with-image">
+          <img src={gamingController} alt="Gaming controller" />
+          <h3>Det gode ved gaming <span className="arrow">&rarr;</span></h3>
+          <p>Læs om de positive sider af gaming</p>
+        </Link>
+        <Link to="/forebyggelse" className="nav-box">
+          <h3>Forebyggelse <span className="arrow">&rarr;</span></h3>
+          <p>Sådan undgår du afhængighed</p>
+        </Link>
+      </section>
+    </div>
   )
 }
 
