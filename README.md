@@ -2,6 +2,10 @@
 
 A Danish educational website about gaming and youth — covering the positive effects of gaming and prevention of gaming addiction. Built with React and deployed on Cloudflare Workers.
 
+## New Here?
+
+Check out the **[Getting Started Guide](docs/getting-started.md)** — it walks you through installing everything from scratch (no coding experience needed).
+
 ## Tech Stack
 
 - **Frontend:** React 19, TypeScript, React Router
